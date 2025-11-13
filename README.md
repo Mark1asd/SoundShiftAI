@@ -1,0 +1,2 @@
+# SoundShiftAI
+AI Music Assistant
