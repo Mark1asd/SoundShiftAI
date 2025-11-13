@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --spotify-green: #1DB954;
+  --spotify-green-hover: #1ed760;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  letter-spacing: -0.4px;
+}
+
+.split-screen { display: flex; min-height: 800px; overflow: hidden; }
+.left-section { flex: 1; padding: 640px; }
+.right-section { width: 40%; padding: 48px; }
